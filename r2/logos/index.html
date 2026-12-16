@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>by Pricope · Logo directions · Round 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Manrope:wght@400;500;600&family=Young+Serif&family=Figtree:wght@400;500;600;700&family=Corinthia:wght@400;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#F4EFE8;--card:#FFFCF7;--ink:#241C17;--soft:#6E625A;--line:rgba(36,28,23,.1)}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+  header{padding:clamp(48px,7vw,88px) 0 32px}
+  .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+  .kicker a{color:inherit}
+  h1{font:400 clamp(40px,6vw,76px)/1 "Instrument Serif",Georgia,serif;margin:.3em 0 .35em}
+  h1 em{color:#8B3F26}
+  .lede{max-width:660px;color:var(--soft);margin:0}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin:32px 0 80px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+  .stage{min-height:300px;display:grid;place-items:center;padding:40px 24px;position:relative}
+  .row{display:flex;border-top:1px solid var(--line)}
+  .row > div{flex:1;display:grid;place-items:center;padding:22px 12px;min-height:120px}
+  .row > div + div{border-left:1px solid var(--line)}
+  .meta{padding:20px 24px 24px;border-top:1px solid var(--line)}
+  .meta .num{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+  .meta h2{font:400 30px/1.1 "Instrument Serif",Georgia,serif;margin:4px 0 6px}
+  .meta p{margin:0;color:var(--soft);font-size:15px}
+  .meta .use{margin-top:10px;font-size:13px;color:var(--ink)}
+  .meta a{color:#8B3F26;text-underline-offset:3px}
+  .fav{width:56px;height:56px;border-radius:14px;display:grid;place-items:center}
+  .fav svg{width:36px;height:36px}
+  .avatar{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 2px #fff,0 0 0 4px #d8c9b8}
+  .avatar svg{width:38px;height:38px}
+  .lock{display:flex;align-items:center;gap:14px}
+  .mono{font:500 11px/1 Manrope;letter-spacing:.22em;text-transform:uppercase}
+
+  /* 1A Arch & Sun — Journal palette */
+  .c1a .stage{background:#F5F0E8;color:#1F1A14;--sun:#B8593A}
+  .c1a .lock svg{width:76px;height:76px}
+  .c1a .word{font:400 46px/1 Fraunces,serif;font-variation-settings:"opsz" 144,"SOFT" 50;letter-spacing:-.01em}
+  .c1a .word em{font-style:italic;color:#B8593A;font-variation-settings:"opsz" 144,"SOFT" 100}
+  .c1a .stack{display:grid;justify-items:center;gap:10px;color:#1F1A14;--sun:#B8593A}
+  .c1a .stack svg{width:44px;height:44px}
+  .c1a .stack .w{font:400 22px/1 Fraunces,serif}
+  .c1a .dark{background:#1F1A14;color:#F5F0E8;--sun:#E3A27E}
+
+  /* 1B Seal — Journal masthead */
+  .c1b .stage{background:#EFE7DA;color:#1F1A14}
+  .seal{width:150px;height:150px;color:#1F1A14}
+  .masthead{font:300 64px/.9 Fraunces,serif;font-variation-settings:"opsz" 144,"SOFT" 0;letter-spacing:.14em;text-transform:uppercase;text-align:center}
+  .masthead small{display:block;font:500 11px/1 Manrope;letter-spacing:.32em;margin-top:14px;color:#8B3F26}
+  .c1b .dark{background:#2A211B;color:#F1E8DB}
+
+  /* 1C Four — Journal golden hour */
+  .c1c .stage{background:linear-gradient(180deg,#F8EADB,#F2DCC4);color:#2A1F18;--sun:#C9733F}
+  .c1c .lock svg{width:70px;height:70px}
+  .c1c .word{font:400 44px/1 Fraunces,serif;font-variation-settings:"opsz" 144,"SOFT" 30}
+  .c1c .word em{font-style:italic;font-variation-settings:"opsz" 144,"SOFT" 100}
+  .c1c .sub{display:block;margin-top:8px;font:500 10.5px/1 Manrope;letter-spacing:.24em;text-transform:uppercase;color:#7A5A44}
+  .c1c .dark{background:#2A1F18;color:#F6E7D6;--sun:#E9A86E}
+
+  /* 3A Label — Sunday Table recipe box */
+  .c3a .stage{background:#FBF4E6;color:#3B2519}
+  .label{width:260px;height:auto;color:#3B2519}
+  .c3a .dark{background:#3B2519;color:#FBF4E6}
+
+  /* 3B Signature — Sunday Table breakfast to dinner */
+  .c3b .stage{background:#FBF4E6;color:#3B2519}
+  .sig{position:relative;display:inline-block;text-align:center}
+  .sig__name{font:400 96px/1 Corinthia,cursive;letter-spacing:.01em;display:block;padding:0 12px}
+  .sig svg{display:block;width:92%;margin:-22px auto 0;height:28px;color:#C2412B;overflow:visible}
+  .sig__sub{display:block;margin-top:14px;font:600 10.5px/1 Figtree;letter-spacing:.3em;text-transform:uppercase;color:#6E7444}
+  .sig-mini{font:400 40px/1 Corinthia,cursive}
+  .c3b .dark{background:#3B2519;color:#FBF4E6}
+
+  /* 3C P-house — Sunday Table planner */
+  .c3c .stage{background:#F6F1E7;color:#2F2A24;--sun:#C2412B;background-image:linear-gradient(rgba(47,42,36,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(47,42,36,.06) 1px,transparent 1px);background-size:22px 22px}
+  .c3c .lock svg{width:62px;height:62px}
+  .c3c .word{font:600 44px/1 Figtree,sans-serif;letter-spacing:-.02em}
+  .c3c .word span{font:400 44px/1 "Young Serif",serif;letter-spacing:0}
+  .c3c .sub{display:block;margin-top:6px;font:500 11px/1 Figtree;letter-spacing:.2em;text-transform:uppercase;color:#6E7444}
+  .c3c .dark{background:#2F2A24;color:#F6F1E7;--sun:#E9806C}
+
+  .compare{border-top:1px solid var(--line);padding:48px 0 80px;color:var(--soft);font-size:14px}
+  @media (max-width:860px){.grid{grid-template-columns:1fr}.c1a .word,.c1c .word,.c3c .word,.c3c .word span{font-size:36px}.masthead{font-size:46px}.sig__name{font-size:76px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker"><a href="../../">by Pricope</a> · Round 2 · Logo directions</div>
+    <h1>Six logos, one <em>family</em></h1>
+    <p class="lede">The current logo is the words "by Pricope" in a serif. Here are six upgrades built from what the family is: a home in Vienna, two parents and two kids, the Romanian-Italian table, slow mornings and evenings, and her handwriting on Instagram. Each one is used in one of the six round-2 pages.</p>
+  </header>
+
+  <div class="grid">
+    <!-- 1A -->
+    <article class="card c1a">
+      <div class="stage">
+        <div class="lock">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 57V29a17 17 0 0 1 34 0v28"/><path d="M9 57h46"/><path d="M15 48h34"/><path d="M23 48a9 9 0 0 1 18 0z" fill="var(--sun)" stroke="var(--sun)"/><path d="M32 36v-3M38 37.6l1.5-2.6M26 37.6l-1.5-2.6M42.4 42l2.6-1.5M21.6 42 19 40.5" stroke="var(--sun)" stroke-width="2"/></svg>
+          <span class="word"><em>by</em> Pricope</span>
+        </div>
+      </div>
+      <div class="row">
+        <div><div class="stack"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 57V29a17 17 0 0 1 34 0v28"/><path d="M9 57h46"/><path d="M15 48h34"/><path d="M23 48a9 9 0 0 1 18 0z" fill="var(--sun)" stroke="var(--sun)"/><path d="M32 36v-3M38 37.6l1.5-2.6M26 37.6l-1.5-2.6M42.4 42l2.6-1.5M21.6 42 19 40.5" stroke="var(--sun)" stroke-width="2"/></svg><span class="w">Pricope</span><span class="mono" style="font-size:9px">Family · Vienna</span></div></div>
+        <div class="dark" style="--sun:#E3A27E"><div class="fav" style="background:#2E2620;color:#F5F0E8"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 57V29a17 17 0 0 1 34 0v28"/><path d="M9 57h46"/><path d="M15 48h34"/><path d="M23 48a9 9 0 0 1 18 0z" fill="var(--sun)" stroke="var(--sun)"/></svg></div></div>
+        <div><div class="avatar" style="background:#B8593A;color:#F5F0E8;--sun:#F5F0E8"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 57V29a17 17 0 0 1 34 0v28"/><path d="M9 57h46"/><path d="M15 48h34"/><path d="M23 48a9 9 0 0 1 18 0z" fill="var(--sun)" stroke="var(--sun)"/></svg></div></div>
+      </div>
+      <div class="meta"><div class="num">1A · Arch &amp; sun</div><h2>A window at sunrise</h2><p>The arch from the Journal page becomes a home window, with the sun rising inside it: slow mornings, a home in Vienna, faith in a soft way (the arch of a church window) without saying it.</p><div class="use">Used in <a href="../1a/">1A · Journal Daylight</a></div></div>
+    </article>
+
+    <!-- 1B -->
+    <article class="card c1b">
+      <div class="stage">
+        <div class="masthead">Pricope<small>The family journal · Vienna</small></div>
+      </div>
+      <div class="row">
+        <div>
+          <svg class="seal" viewBox="0 0 120 120" fill="none" stroke="currentColor" aria-hidden="true"><defs><path id="sealArcA" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1-90 0"/></defs><circle cx="60" cy="60" r="56" stroke-width="1.4"/><circle cx="60" cy="60" r="35" stroke-width=".9"/><text fill="currentColor" stroke="none" font-family="Manrope" font-weight="600" font-size="8.6"><textPath href="#sealArcA" textLength="276" lengthAdjust="spacing">PRICOPE · FAMILY · VIENNA · RO · IT ·</textPath></text><text x="60" y="75" text-anchor="middle" fill="currentColor" stroke="none" font-family="Fraunces" font-style="italic" font-size="44">P</text></svg>
+        </div>
+        <div class="dark"><svg class="seal" style="width:96px;height:96px;color:#F1E8DB" viewBox="0 0 120 120" fill="none" stroke="currentColor" aria-hidden="true"><defs><path id="sealArcB" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1-90 0"/></defs><circle cx="60" cy="60" r="56" stroke-width="1.6"/><circle cx="60" cy="60" r="35" stroke-width="1"/><text fill="currentColor" stroke="none" font-family="Manrope" font-weight="600" font-size="8.6"><textPath href="#sealArcB" textLength="276" lengthAdjust="spacing">PRICOPE · FAMILY · VIENNA · RO · IT ·</textPath></text><text x="60" y="75" text-anchor="middle" fill="currentColor" stroke="none" font-family="Fraunces" font-style="italic" font-size="44">P</text></svg></div>
+        <div><div class="avatar" style="background:#1F1A14;color:#F1E8DB"><span style="font:italic 400 34px/1 Fraunces">P</span></div></div>
+      </div>
+      <div class="meta"><div class="num">1B · Masthead &amp; seal</div><h2>Like a magazine cover</h2><p>"PRICOPE" set wide like the title of a printed magazine, plus a round seal with a soft italic P. The seal works as stamp, favicon and Instagram avatar; the masthead carries the hero.</p><div class="use">Used in <a href="../1b/">1B · Journal Masthead</a></div></div>
+    </article>
+
+    <!-- 1C -->
+    <article class="card c1c">
+      <div class="stage">
+        <div class="lock">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 54V27a6 6 0 0 1 12 0v27"/><path d="M21 54V39a5 5 0 0 1 10 0v15"/><path d="M33 54V39a5 5 0 0 1 10 0v15"/><path d="M46 54V27a6 6 0 0 1 12 0v27"/><path d="M3 54h58"/><circle cx="32" cy="22" r="3.4" fill="var(--sun)" stroke="none"/></svg>
+          <span><span class="word"><em>by</em> Pricope</span><span class="sub">The Pricope family · Vienna</span></span>
+        </div>
+      </div>
+      <div class="row">
+        <div style="--sun:#C9733F"><svg style="width:84px;height:84px;color:#2A1F18" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 54V27a6 6 0 0 1 12 0v27"/><path d="M21 54V39a5 5 0 0 1 10 0v15"/><path d="M33 54V39a5 5 0 0 1 10 0v15"/><path d="M46 54V27a6 6 0 0 1 12 0v27"/><path d="M3 54h58"/><circle cx="32" cy="22" r="3.4" fill="var(--sun)" stroke="none"/></svg></div>
+        <div class="dark"><div class="fav" style="background:#3A2C22;color:#F6E7D6"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 54V27a6 6 0 0 1 12 0v27"/><path d="M21 54V39a5 5 0 0 1 10 0v15"/><path d="M33 54V39a5 5 0 0 1 10 0v15"/><path d="M46 54V27a6 6 0 0 1 12 0v27"/><circle cx="32" cy="20" r="4" fill="var(--sun)" stroke="none"/></svg></div></div>
+        <div><div class="avatar" style="background:#E9C9A4;color:#2A1F18;--sun:#B8593A"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 54V27a6 6 0 0 1 12 0v27"/><path d="M21 54V39a5 5 0 0 1 10 0v15"/><path d="M33 54V39a5 5 0 0 1 10 0v15"/><path d="M46 54V27a6 6 0 0 1 12 0v27"/><circle cx="32" cy="20" r="4" fill="var(--sun)" stroke="none"/></svg></div></div>
+      </div>
+      <div class="meta"><div class="num">1C · Family of arches</div><h2>Two tall, two small</h2><p>Four arches side by side, two parents and two kids, under one sun. It reads as a row of Vienna windows and as the family at the same time. Simple enough for a favicon.</p><div class="use">Used in <a href="../1c/">1C · Journal Golden Hour</a></div></div>
+    </article>
+
+    <!-- 3A -->
+    <article class="card c3a">
+      <div class="stage">
+        <svg class="label" viewBox="0 0 220 120" fill="none" stroke="currentColor" aria-hidden="true"><rect x="3" y="3" width="214" height="114" rx="57" stroke-width="2"/><rect x="11" y="11" width="198" height="98" rx="49" stroke-width="1"/><text x="110" y="42" text-anchor="middle" fill="currentColor" stroke="none" font-family="Figtree" font-weight="600" font-size="9" letter-spacing="3.4">FAMILY TABLE</text><text x="110" y="76" text-anchor="middle" fill="currentColor" stroke="none" font-family="Young Serif" font-size="34">Pricope</text><text x="110" y="96" text-anchor="middle" fill="currentColor" stroke="none" font-family="Figtree" font-weight="600" font-size="8" letter-spacing="3.4">VIENNA</text><g stroke="#6E7444" stroke-width="1.3" stroke-linecap="round"><path d="M64 93c8-1 14-3 18-6"/><path d="M70 92.5c-1-3 1-5 4-5.5c0 3-1.5 5-4 5.5zM77 90c-1-3 1-5 4-5.5c0 3-1.5 5-4 5.5z" fill="#6E7444"/><path d="M156 93c-8-1-14-3-18-6"/><path d="M150 92.5c1-3-1-5-4-5.5c0 3 1.5 5 4 5.5zM143 90c1-3-1-5-4-5.5c0 3 1.5 5 4 5.5z" fill="#6E7444"/></g></svg>
+      </div>
+      <div class="row">
+        <div><span style="font:400 30px/1 'Young Serif'">by Pricope</span></div>
+        <div class="dark"><div class="fav" style="background:#4A3122;color:#FBF4E6;border-radius:50%"><span style="font:400 30px/1 'Young Serif'">P</span></div></div>
+        <div><div class="avatar" style="background:#C2412B;color:#FBF4E6"><span style="font:400 32px/1 'Young Serif'">P</span></div></div>
+      </div>
+      <div class="meta"><div class="num">3A · Pantry label</div><h2>A label for the family table</h2><p>An oval jar label, like the printables she makes: "Family table · Pricope · Vienna" with two olive sprigs for the Italian side. Calm, warm and easy to print on stickers, boxes and recipe cards.</p><div class="use">Used in <a href="../3a/">3A · Sunday Table Recipe Box</a></div></div>
+    </article>
+
+    <!-- 3B -->
+    <article class="card c3b">
+      <div class="stage">
+        <div class="sig"><span class="sig__name">Pricope</span><svg viewBox="0 0 300 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 18C70 26 160 8 262 14"/><circle cx="280" cy="13" r="6" fill="currentColor" stroke="none"/></svg><span class="sig__sub">Family · Vienna</span></div>
+      </div>
+      <div class="row">
+        <div><span class="sig-mini">by Pricope</span></div>
+        <div class="dark"><span class="sig-mini" style="font-size:46px">Pricope</span></div>
+        <div><div class="avatar" style="background:#FBF4E6;color:#3B2519"><span style="font:400 44px/1 Corinthia">P</span></div></div>
+      </div>
+      <div class="meta"><div class="num">3B · Signature</div><h2>Signed by hand</h2><p>Her own handwriting is all over her Reels. The logo becomes a signature with a swash that ends in a small sun, the same sun that crosses the page from breakfast to dinner.</p><div class="use">Used in <a href="../3b/">3B · Sunday Table Breakfast to Dinner</a> · Best of all: Cristina signs it herself on paper and we trace it.</div></div>
+    </article>
+
+    <!-- 3C -->
+    <article class="card c3c">
+      <div class="stage">
+        <div class="lock">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 56V12h12a14 14 0 0 1 0 28H20"/><circle cx="32" cy="26" r="5" fill="var(--sun)" stroke="none"/><path d="M12 56h32" stroke-width="2.2"/></svg>
+          <span><span class="word"><span>by</span> Pricope</span><span class="sub">Family planner · Vienna</span></span>
+        </div>
+      </div>
+      <div class="row">
+        <div style="--sun:#C2412B"><svg style="width:70px;height:70px;color:#2F2A24" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 56V12h12a14 14 0 0 1 0 28H20"/><circle cx="32" cy="26" r="5" fill="var(--sun)" stroke="none"/><path d="M12 56h32" stroke-width="2.2"/></svg></div>
+        <div class="dark"><div class="fav" style="background:#3C362F;color:#F6F1E7"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 56V12h12a14 14 0 0 1 0 28H20"/><circle cx="32" cy="26" r="5.5" fill="var(--sun)" stroke="none"/></svg></div></div>
+        <div><div class="avatar" style="background:#6E7444;color:#F6F1E7;--sun:#F3D68F"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 56V12h12a14 14 0 0 1 0 28H20"/><circle cx="32" cy="26" r="5.5" fill="var(--sun)" stroke="none"/></svg></div></div>
+      </div>
+      <div class="meta"><div class="num">3C · The P house</div><h2>A P that is a home</h2><p>The P is drawn like a house with a round window, and the sun sits in the window. Clean and geometric, made for the planner look: works tiny on a favicon and big on printed sheets.</p><div class="use">Used in <a href="../3c/">3C · Sunday Table Family Planner</a></div></div>
+    </article>
+  </div>
+
+  <div class="compare">All marks are drawn as simple lines so they stay sharp from a 16 px favicon to a printed sticker. Fonts: Fraunces, Young Serif, Figtree, Manrope and Corinthia (all free Google Fonts). Nothing here is final: pick the direction, then we refine it properly.</div>
+</div>
+<script>window.BP_ROOT="../../";</script>
+<script src="../../shared/switcher.js" defer></script>
+</body>
+</html>

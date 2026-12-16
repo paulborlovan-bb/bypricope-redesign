@@ -13,3 +13,9 @@ Local preview: `node serve.mjs 8794` → http://localhost:8794
 
 Note: `tools/build-v1.mjs`, `build-v3.mjs`, `build-v4.mjs` and `v5/build.mjs` generate those variants' `index.html` from `shared/content.js`.
 Running them overwrites hand edits in that `index.html`.
+
+## Round 2 (16 Dec 2026)
+- `r2/1a`, `r2/1b`, `r2/1c`: three versions grown from V1 Journal (1A and 1C with the scroll sun).
+- `r2/3a`, `r2/3b`, `r2/3c`: three calmer versions grown from V3 Sunday Table (3B with the scroll sun).
+- `r2/logos`: the six logo directions, one per page.
+- The r2 pages are edited by hand (no build scripts). Logo SVGs in `shared/brand/`.

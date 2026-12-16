@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>by Pricope · Five directions</title>
+<title>by Pricope · Round 2</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -39,6 +39,22 @@
   .fonts{font-size:12px;color:var(--soft)}
   .open{font-weight:500;font-size:14px;white-space:nowrap}
   .open::after{content:" →"}
+  .group{font:400 clamp(30px,3.4vw,44px)/1.05 "Instrument Serif",Georgia,serif;margin:8px 0 0}
+  .group em{color:var(--accent)}
+  .group.small{font-size:26px;color:var(--soft);border-top:1px solid var(--line);padding-top:40px;margin-top:24px}
+  .grid.r2{margin:20px 0 56px}
+  .grid.r2 .card,.grid.r2 .card:nth-child(4),.grid.r2 .card:nth-child(5){grid-column:span 2}
+  .tag{position:absolute;top:12px;left:12px;background:rgba(255,252,247,.92);color:var(--accent);font:600 11px/1 Inter;letter-spacing:.12em;text-transform:uppercase;padding:7px 10px;border-radius:999px}
+  .logos{display:grid;grid-template-columns:1fr 1.3fr;gap:32px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;text-decoration:none;margin:0 0 72px;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+  .logos:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(36,28,23,.25)}
+  .logos h2{font:400 34px/1.05 "Instrument Serif",Georgia,serif;margin:6px 0 8px}
+  .logos p{margin:0;color:var(--soft);font-size:15px}
+  .logos img{width:100%;border-radius:12px;display:block;aspect-ratio:16/9;object-fit:cover;object-position:top}
+  .grid.r1{grid-template-columns:repeat(5,1fr);gap:14px;margin-top:20px}
+  .grid.r1 .card,.grid.r1 .card:nth-child(4),.grid.r1 .card:nth-child(5){grid-column:auto}
+  .grid.r1 .card h2{font-size:24px}
+  .grid.r1 .card p,.grid.r1 .fonts{display:none}
+  .grid.r1 .body{padding:14px 16px 16px;gap:6px}
   section.info{border-top:1px solid var(--line);padding:56px 0;display:grid;grid-template-columns:1fr 2fr;gap:40px}
   section.info h3{font:400 34px/1.1 "Instrument Serif",Georgia,serif;margin:0}
   ol.flow{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;counter-reset:f}
@@ -51,20 +67,88 @@
   .cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
   .cols h4{margin:0 0 8px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);font-weight:500}
   footer{padding:32px 0 48px;color:var(--soft);font-size:13px;border-top:1px solid var(--line)}
-  @media (max-width:980px){.card,.card:nth-child(4),.card:nth-child(5){grid-column:span 3}.card:nth-child(5){grid-column:span 6}ol.flow{grid-template-columns:1fr 1fr}section.info{grid-template-columns:1fr}}
-  @media (max-width:640px){.grid{grid-template-columns:1fr}.card,.card:nth-child(4),.card:nth-child(5){grid-column:auto}.cols{grid-template-columns:1fr}ol.flow{grid-template-columns:1fr}}
+  @media (max-width:980px){.grid.r2 .card,.grid.r2 .card:nth-child(4),.grid.r2 .card:nth-child(5){grid-column:span 3}.grid.r2 .card:nth-child(3){grid-column:span 6}.grid.r1{grid-template-columns:repeat(3,1fr)}.logos{grid-template-columns:1fr}.card,.card:nth-child(4),.card:nth-child(5){grid-column:span 3}.card:nth-child(5){grid-column:span 6}ol.flow{grid-template-columns:1fr 1fr}section.info{grid-template-columns:1fr}}
+  @media (max-width:640px){.grid{grid-template-columns:1fr}.grid.r2 .card,.grid.r2 .card:nth-child(3),.grid.r2 .card:nth-child(4),.grid.r2 .card:nth-child(5){grid-column:auto}.grid.r1{grid-template-columns:1fr 1fr}.card,.card:nth-child(4),.card:nth-child(5){grid-column:auto}.cols{grid-template-columns:1fr}ol.flow{grid-template-columns:1fr}}
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <div class="kicker">by Pricope · Media kit redesign · Round 1 · December 2026</div>
-    <h1>Five directions for <em>Cristina</em></h1>
-    <p class="lede">Same restructured copy, same real photos and the same live Instagram numbers in all five. What changes is the mood, the colours and the way the page moves. Open each one, scroll it to the end, and pick what you like, even if it is a mix.</p>
+    <div class="kicker">by Pricope · Media kit redesign · Round 2 · December 2026</div>
+    <h1>Six pages, six logos, one <em>family</em></h1>
+    <p class="lede">Round 2 builds on what you liked most: the Journal (1) and the Sunday Table (3), plus the sun from "A Day With Us" that rises and sets as you scroll. Three versions grow out of each, every one with its own logo. Same copy, same real photos, same live Instagram numbers.</p>
   </header>
 
-  <div class="grid">
+  <h2 class="group">From <em>Journal</em></h2>
+  <div class="grid r2">
+    <a class="card" href="r2/1a/">
+      <div class="thumb"><img src="assets/thumbs/r2-1a.jpg" alt="Preview of 1A · Logo: arch &amp; sun, Journal Daylight" loading="lazy"><span class="tag">Sun</span></div>
+      <div class="body">
+        <div class="num">1A · Logo: arch &amp; sun</div>
+        <h2>Journal Daylight</h2>
+        <p>The Journal in her colours, now as one whole day: the light moves from sunrise to evening as you scroll, a small clock runs in the header and the sun in the logo rises with it.</p>
+        <div class="meta"><span class="sw"><i style="background:#F6E4D9"></i><i style="background:#F5F0E8"></i><i style="background:#E8C29A"></i><i style="background:#211813"></i></span><span class="open">Open</span></div>
+      </div>
+    </a>
+    <a class="card" href="r2/1b/">
+      <div class="thumb"><img src="assets/thumbs/r2-1b.jpg" alt="Preview of 1B · Logo: masthead &amp; seal, Journal Masthead" loading="lazy"></div>
+      <div class="body">
+        <div class="num">1B · Logo: masthead &amp; seal</div>
+        <h2>Journal Masthead</h2>
+        <p>The calmest and most editorial one. The media kit as a printed family magazine: a cover with a big PRICOPE masthead, a table of contents, spreads with drop caps and pull quotes.</p>
+        <div class="meta"><span class="sw"><i style="background:#F3ECE1"></i><i style="background:#E6DCCB"></i><i style="background:#B0533A"></i><i style="background:#4B4A33"></i></span><span class="open">Open</span></div>
+      </div>
+    </a>
+    <a class="card" href="r2/1c/">
+      <div class="thumb"><img src="assets/thumbs/r2-1c.jpg" alt="Preview of 1C · Logo: family of arches, Journal Golden Hour" loading="lazy"><span class="tag">Sun</span></div>
+      <div class="body">
+        <div class="num">1C · Logo: family of arches</div>
+        <h2>Journal Golden Hour</h2>
+        <p>Four arches, two tall and two small, like the family. One big soft sun rises behind the hero photos and slowly sets at the end of the page, warming everything to golden hour.</p>
+        <div class="meta"><span class="sw"><i style="background:#F7EEE2"></i><i style="background:#F2DCC4"></i><i style="background:#E9C29C"></i><i style="background:#B8593A"></i></span><span class="open">Open</span></div>
+      </div>
+    </a>
+  </div>
+
+  <h2 class="group">From <em>Sunday Table</em></h2>
+  <div class="grid r2">
+    <a class="card" href="r2/3a/">
+      <div class="thumb"><img src="assets/thumbs/r2-3a.jpg" alt="Preview of 3A · Logo: pantry label, Recipe Box" loading="lazy"></div>
+      <div class="body">
+        <div class="num">3A · Logo: pantry label</div>
+        <h2>Recipe Box</h2>
+        <p>Sunday Table, calmer and more grown-up: a tidy family recipe box. The six themes are printable recipe cards with tabs, the packages a clean printed menu, nothing wobbly.</p>
+        <div class="meta"><span class="sw"><i style="background:#FAF4E8"></i><i style="background:#FFFDF8"></i><i style="background:#C2412B"></i><i style="background:#6E7444"></i></span><span class="open">Open</span></div>
+      </div>
+    </a>
+    <a class="card" href="r2/3b/">
+      <div class="thumb"><img src="assets/thumbs/r2-3b.jpg" alt="Preview of 3B · Logo: signature, Breakfast to Dinner" loading="lazy"><span class="tag">Sun</span></div>
+      <div class="body">
+        <div class="num">3B · Logo: signature</div>
+        <h2>Breakfast to Dinner</h2>
+        <p>One day around the family table, from breakfast to a candlelit dinner. The sun crosses the page with the meals, and the signature logo ends in that same sun.</p>
+        <div class="meta"><span class="sw"><i style="background:#FBF3E4"></i><i style="background:#F7E7BF"></i><i style="background:#B85F45"></i><i style="background:#2E1D15"></i></span><span class="open">Open</span></div>
+      </div>
+    </a>
+    <a class="card" href="r2/3c/">
+      <div class="thumb"><img src="assets/thumbs/r2-3c.jpg" alt="Preview of 3C · Logo: the P house, Family Planner" loading="lazy"></div>
+      <div class="body">
+        <div class="num">3C · Logo: the P house</div>
+        <h2>Family Planner</h2>
+        <p>The media kit as a set of beautiful printables, like the templates she makes: sheets that stack as you scroll, a numbers tracker, a planner grid, checkboxes that tick themselves.</p>
+        <div class="meta"><span class="sw"><i style="background:#F4EEE4"></i><i style="background:#FFFEFA"></i><i style="background:#8A9A7B"></i><i style="background:#C2412B"></i></span><span class="open">Open</span></div>
+      </div>
+    </a>
+  </div>
+
+  <a class="logos" href="r2/logos/">
+    <div><div class="num">Logo directions</div><h2>Six logos, side by side</h2><p>Arch &amp; sun, masthead &amp; seal, family of arches, pantry label, signature and the P house. Each shown big, as a favicon, on dark and as an Instagram avatar.</p></div>
+    <img src="assets/thumbs/r2-logos.jpg" alt="Preview of the six logo directions" loading="lazy">
+  </a>
+
+  <h2 class="group small">Round 1 · the five first directions</h2>
+  <div class="grid r1">
     <a class="card" href="v1/">
       <div class="thumb"><img src="assets/thumbs/v1.jpg" alt="Preview of variant 1, Journal" loading="lazy"></div>
       <div class="body">
@@ -148,6 +232,7 @@
       <div>
         <h4>Open points</h4>
         <ul class="plain">
+          <li><b>Logo.</b> Pick one of the six marks (or a mix). For the signature logo, the best version is Cristina writing her name on paper; we trace it.</li>
           <li><b>Photos in full size.</b> The current site has them at 1200 px; for full-screen pictures we need the originals.</li>
           <li><b>E-mail.</b> The site says hello@bypricope.com, the Instagram bio says cris@bypricope.com. Which one is the main one?</li>
           <li><b>Languages.</b> English now. German and Romanian versions later?</li>
