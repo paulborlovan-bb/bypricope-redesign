@@ -1,0 +1,41 @@
+{
+  "updated": "2026-12-16T06:00:00+01:00",
+  "source": "Instagram Graph API · demo snapshot",
+  "followers": 7026,
+  "views30d": 340700,
+  "posts": 567,
+  "outsideRomania": 26.5,
+  "audience": {
+    "gender": [
+      { "label": "Women", "value": 88.2 },
+      { "label": "Men", "value": 11.8 }
+    ],
+    "age": [
+      { "label": "18–24", "value": 17.2 },
+      { "label": "25–34", "value": 51.1 },
+      { "label": "35–44", "value": 21.8 },
+      { "label": "45–54", "value": 5.7 }
+    ],
+    "countries": [
+      { "label": "Romania", "code": "RO", "value": 73.5 },
+      { "label": "Germany", "code": "DE", "value": 4.5 },
+      { "label": "Austria", "code": "AT", "value": 4.5 },
+      { "label": "United Kingdom", "code": "UK", "value": 4.0 }
+    ]
+  },
+  "latest": [
+    { "img": "assets/img/ig/ig-04-teams.jpg", "type": "reel", "date": "2026-12-15", "label": "Team Boys vs Team Girls", "url": "https://www.instagram.com/pricope_family/reel/Dg-yHB0BdF5/" },
+    { "img": "assets/img/ig/ig-05-advent.jpg", "type": "reel", "date": "2026-12-14", "label": "Mariazell Advent", "url": "https://www.instagram.com/pricope_family/reel/Dg8I1Zmhf82/" },
+    { "img": "assets/img/ig/ig-06-ski.jpg", "type": "reel", "date": "2026-12-12", "label": "First turns on the slope", "url": "https://www.instagram.com/pricope_family/reel/Dg2WsPtNbix/" },
+    { "img": "assets/img/ig/ig-07-terrace.jpg", "type": "photo", "date": "2026-12-11", "label": "Terrace in South Tyrol", "url": "https://www.instagram.com/pricope_family/p/DgzxyV9DTDd/" },
+    { "img": "assets/img/ig/ig-08-redcoat.jpg", "type": "reel", "date": "2026-12-09", "label": "A winter weekend", "url": "https://www.instagram.com/pricope_family/reel/DgvUcYPufMi/" },
+    { "img": "assets/img/ig/ig-09-pony.jpg", "type": "reel", "date": "2026-12-08", "label": "Dolomites, you’re beautiful", "url": "https://www.instagram.com/pricope_family/reel/DgsxmvMuDX0/" },
+    { "img": "assets/img/ig/ig-10-skislope.jpg", "type": "photo", "date": "2026-12-08", "label": "Ski day", "url": "https://www.instagram.com/pricope_family/p/DgsULy7jTwW/" },
+    { "img": "assets/img/ig/ig-11-alpine.jpg", "type": "reel", "date": "2026-12-07", "label": "You, me & alpine views", "url": "https://www.instagram.com/pricope_family/reel/DgqLaVqOIGk/" }
+  ],
+  "pinned": [
+    { "img": "assets/img/ig/ig-01-pin-mountains.jpg", "url": "https://www.instagram.com/pricope_family/p/DNfTa4JI8eC/" },
+    { "img": "assets/img/ig/ig-02-pin-meadow.jpg", "url": "https://www.instagram.com/pricope_family/p/DLdG13roJh-/" },
+    { "img": "assets/img/ig/ig-03-pin-bridge.jpg", "url": "https://www.instagram.com/pricope_family/p/DNXk93bNSNF/" }
+  ]
+}
