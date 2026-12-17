@@ -50,6 +50,9 @@
   .logos h2{font:400 34px/1.05 "Instrument Serif",Georgia,serif;margin:6px 0 8px}
   .logos p{margin:0;color:var(--soft);font-size:15px}
   .logos img{width:100%;border-radius:12px;display:block;aspect-ratio:16/9;object-fit:cover;object-position:top}
+  .r3pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:20px 0 40px}
+  .r3pair .logos{grid-template-columns:1fr;margin:0;gap:20px;align-items:start}
+  .r3pair .logos img{order:-1}
   .grid.r1{grid-template-columns:repeat(5,1fr);gap:14px;margin-top:20px}
   .grid.r1 .card,.grid.r1 .card:nth-child(4),.grid.r1 .card:nth-child(5){grid-column:auto}
   .grid.r1 .card h2{font-size:24px}
@@ -68,19 +71,31 @@
   .cols h4{margin:0 0 8px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);font-weight:500}
   footer{padding:32px 0 48px;color:var(--soft);font-size:13px;border-top:1px solid var(--line)}
   @media (max-width:980px){.grid.r2 .card,.grid.r2 .card:nth-child(4),.grid.r2 .card:nth-child(5){grid-column:span 3}.grid.r2 .card:nth-child(3){grid-column:span 6}.grid.r1{grid-template-columns:repeat(3,1fr)}.logos{grid-template-columns:1fr}.card,.card:nth-child(4),.card:nth-child(5){grid-column:span 3}.card:nth-child(5){grid-column:span 6}ol.flow{grid-template-columns:1fr 1fr}section.info{grid-template-columns:1fr}}
-  @media (max-width:640px){.grid{grid-template-columns:1fr}.grid.r2 .card,.grid.r2 .card:nth-child(3),.grid.r2 .card:nth-child(4),.grid.r2 .card:nth-child(5){grid-column:auto}.grid.r1{grid-template-columns:1fr 1fr}.card,.card:nth-child(4),.card:nth-child(5){grid-column:auto}.cols{grid-template-columns:1fr}ol.flow{grid-template-columns:1fr}}
+  @media (max-width:640px){.r3pair{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.grid.r2 .card,.grid.r2 .card:nth-child(3),.grid.r2 .card:nth-child(4),.grid.r2 .card:nth-child(5){grid-column:auto}.grid.r1{grid-template-columns:1fr 1fr}.card,.card:nth-child(4),.card:nth-child(5){grid-column:auto}.cols{grid-template-columns:1fr}ol.flow{grid-template-columns:1fr}}
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <div class="kicker">by Pricope · Media kit redesign · Round 2 · December 2026</div>
+    <div class="kicker">by Pricope · Media kit redesign · Round 3 · December 2026</div>
     <h1>Six pages, six logos, one <em>family</em></h1>
     <p class="lede">Round 2 builds on what you liked most: the Journal (1) and the Sunday Table (3), plus the sun from "A Day With Us" that rises and sets as you scroll. Three versions grow out of each, every one with its own logo. Same copy, same real photos, same live Instagram numbers.</p>
   </header>
 
-  <h2 class="group">From <em>Journal</em></h2>
+  <h2 class="group">Round 3 · <em>logos</em> and the link to send</h2>
+  <div class="r3pair">
+    <a class="logos" href="r3/logos/">
+      <div><div class="num">Five new logos</div><h2>Label, handwriting, the four of them</h2><p>Built from the three favourites: signed label, four olive leaves, the Vienna window, a Romanian cross-stitch tree and a signature under one arch.</p></div>
+      <img src="assets/thumbs/r3-logos.jpg" alt="Preview of the five round-3 logo directions" loading="lazy">
+    </a>
+    <a class="logos" href="preview/">
+      <div><div class="num">Link for Cristina</div><h2>Only 3A and 3B</h2><p>A clean link with two versions: 3A Recipe box as Version 1 and 3B Breakfast to dinner as Version 2, no other variants. The chosen logo goes in before we send it.</p></div>
+      <img src="assets/thumbs/preview.jpg" alt="Preview of the link with versions 1 and 2" loading="lazy">
+    </a>
+  </div>
+
+  <h2 class="group small">Round 2 · from <em>Journal</em></h2>
   <div class="grid r2">
     <a class="card" href="r2/1a/">
       <div class="thumb"><img src="assets/thumbs/r2-1a.jpg" alt="Preview of 1A · Logo: arch &amp; sun, Journal Daylight" loading="lazy"><span class="tag">Sun</span></div>
@@ -111,7 +126,7 @@
     </a>
   </div>
 
-  <h2 class="group">From <em>Sunday Table</em></h2>
+  <h2 class="group small" style="border-top:0;padding-top:0;margin-top:0">Round 2 · from <em>Sunday Table</em></h2>
   <div class="grid r2">
     <a class="card" href="r2/3a/">
       <div class="thumb"><img src="assets/thumbs/r2-3a.jpg" alt="Preview of 3A · Logo: pantry label, Recipe Box" loading="lazy"></div>

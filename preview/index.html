@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>by Pricope · Website preview</title>
+<meta name="theme-color" content="#FBF4E6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#FBF4E6;--card:#FFFCF6;--ink:#3B2519;--soft:#6F5A4B;--accent:#B5452C;--line:rgba(59,37,25,.12)}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 clamp(18px,4vw,44px)}
+  .brand{padding:28px 0 0;font:400 22px/1 "Young Serif",Georgia,serif}
+  .brand i{font-style:normal;color:var(--accent)}
+  header{padding:clamp(48px,8vw,96px) 0 clamp(32px,5vw,48px)}
+  .kicker{font:600 11.5px/1 Figtree,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
+  h1{font:400 clamp(40px,6.2vw,78px)/1.02 "Instrument Serif",Georgia,serif;margin:.35em 0 .4em;max-width:16ch}
+  h1 em{color:var(--accent)}
+  .lede{max-width:620px;margin:0;color:var(--soft);font-size:17px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:0 0 56px}
+  .card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;color:inherit;text-decoration:none;transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 22px 44px -24px rgba(59,37,25,.35)}
+  .card:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+  .thumb{aspect-ratio:16/10;overflow:hidden;background:#efe5d4}
+  .thumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+  .card:hover .thumb img{transform:scale(1.025)}
+  .body{padding:24px 26px 28px;display:grid;gap:8px}
+  .num{font:600 11px/1 Figtree,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+  .card h2{font:400 34px/1.05 "Instrument Serif",Georgia,serif;margin:0}
+  .card p{margin:0;color:var(--soft)}
+  .open{margin-top:8px;font-weight:600;color:var(--ink)}
+  .open span{display:inline-block;transition:transform .3s}
+  .card:hover .open span{transform:translateX(4px)}
+  footer{border-top:1px solid var(--line);padding:24px 0 56px;color:var(--soft);font-size:14px}
+  @media (max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><i>by</i> Pricope</div>
+  <header>
+    <div class="kicker">Website preview</div>
+    <h1>Two versions of the new <em>by&nbsp;Pricope</em> website</h1>
+    <p class="lede">Both are built with your own texts, photos, brand collaborations and Instagram numbers. Open each one on your laptop and on your phone, and scroll slowly: a lot happens while you scroll.</p>
+  </header>
+
+  <div class="grid">
+    <a class="card" href="1/">
+      <div class="thumb"><img src="../assets/thumbs/r2-3a.jpg" alt="Preview of version 1, Recipe box"></div>
+      <div class="body">
+        <div class="num">Version 1</div>
+        <h2>Recipe box</h2>
+        <p>Calm and printed, like the templates you make. Your topics are recipe cards with tabs, the packages read like a printed menu, and every brand you worked with sits in its own tile.</p>
+        <div class="open">Open version 1 <span aria-hidden="true">→</span></div>
+      </div>
+    </a>
+    <a class="card" href="2/">
+      <div class="thumb"><img src="../assets/thumbs/r2-3b.jpg" alt="Preview of version 2, Breakfast to dinner"></div>
+      <div class="body">
+        <div class="num">Version 2</div>
+        <h2>Breakfast to dinner</h2>
+        <p>The page follows one day around the family table. As you scroll, the light moves from morning to evening, and the sun turns into a candle at dinner.</p>
+        <div class="open">Open version 2 <span aria-hidden="true">→</span></div>
+      </div>
+    </a>
+  </div>
+
+  <footer>A private preview, not the live site yet. Nothing here is final: tell us what you like and what you would change.</footer>
+</div>
+</body>
+</html>
