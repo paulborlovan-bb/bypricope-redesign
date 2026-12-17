@@ -836,3 +836,32 @@ svg { text-transform: none; letter-spacing: normal; font-weight: 400; font-style
   .pulse::after { display: none; }
   .site-head.is-hidden { transform: none; }
 }
+
+/* ---------- Logo 03 · The Vienna window ---------- */
+.logo { display: inline-flex; min-width: 0; height: auto; }
+.bm--head { font-size: 1.55rem; --bm-sun: var(--tomato); --bm-by: var(--tomato); }
+.bm--head .bm-win { width: 1.5em; height: 1.5em; margin-top: -.12em; }
+.logo-badge { display: none; }
+.rcard-mark, .peek-head svg, .menu-orn svg, .letter-head svg { --bm-sun: var(--tomato); }
+.hero-label.hero-arch {
+  width: 25%; top: 3%; aspect-ratio: 4 / 5; border-radius: 999px 999px 14px 14px;
+  display: grid; place-items: center; padding-top: 10%; container-type: inline-size;
+  --bm-sun: var(--tomato); --bm-by: var(--tomato);
+}
+.hero-arch .bm { font-size: 14.5cqi; }
+.hero-arch .bm-win { width: 2.3em; height: 2.3em; }
+.hero-arch .bm-sub { font-size: max(4.4cqi, 7px); letter-spacing: .2em; margin-top: .75em; }
+.hero-arch::after { content: ""; position: absolute; inset: 5% 5% 4%; border: 1px solid var(--line, rgba(59, 37, 25, .14)); border-radius: 999px 999px 10px 10px; pointer-events: none; }
+.foot-label { width: auto; display: inline-block; }
+.bm--foot { font-size: clamp(2.1rem, 3.4vw, 2.8rem); color: var(--linen); --bm-sun: #F0A868; --bm-by: #F0A868; --bm-glow: #F3D68F; --bm-lit: .16; }
+@media (max-width: 760px) {
+  .hero-label.hero-arch { width: 30%; top: 1.5%; padding-top: 4%; }
+  .hero-arch .bm-sub { display: none; }
+  .hero-arch .bm { font-size: 17cqi; }
+  .bm--head { font-size: 1.4rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .js:not(.no-anim) .hero-arch .bm-win .s { animation: winrise 2s cubic-bezier(.2, .7, .2, 1) 1.3s both; }
+  .js:not(.no-anim) .bm--head .bm-win .s { animation: winrise 1.6s cubic-bezier(.2, .7, .2, 1) .5s both; }
+}
+@keyframes winrise { from { transform: translateY(15px); } to { transform: none; } }

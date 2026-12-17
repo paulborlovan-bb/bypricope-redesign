@@ -939,3 +939,25 @@ html.day-on:not(.is-night) .candles { opacity: 0; }
   .recipe:hover .recipe-back { opacity: 1; }
   .recipe:hover .recipe-front { opacity: 0; }
 }
+
+/* ---------- Logo 03 · The Vienna window ---------- */
+.bm--head { font-size: 1.6rem; color: var(--fg); --bm-sun: var(--sun); --bm-by: var(--swash); }
+.bm--head .bm-win { width: 1.5em; height: 1.5em; margin-top: -.12em; }
+.is-night .bm--head { --bm-lit: .3; }
+.hero-brand { margin: clamp(10px, 1.6vw, 20px) 0 clamp(16px, 2.2vw, 28px); }
+.bm--hero { font-size: clamp(2.6rem, 4.6vw, 4.1rem); color: var(--fg); --bm-sun: var(--sun); --bm-by: var(--swash); gap: .16em; }
+.bm--hero .bm-win { width: 1.45em; height: 1.45em; margin-top: -.14em; }
+.bm--foot { font-size: clamp(2.3rem, 4vw, 3.3rem); color: var(--fg); --bm-sun: #F3D68F; --bm-by: var(--swash); --bm-glow: #F3D68F; --bm-lit: .22; }
+@media (max-width: 560px) { .bm--head { font-size: 1.3rem; } }
+@media (prefers-reduced-motion: no-preference) {
+  .js:not(.no-anim) .bm--hero:not(.is-signed) .bm-word {
+    --rv: 0;
+    -webkit-mask-image: linear-gradient(90deg, #000 calc(var(--rv) * 125% - 25%), transparent calc(var(--rv) * 125%));
+    mask-image: linear-gradient(90deg, #000 calc(var(--rv) * 125% - 25%), transparent calc(var(--rv) * 125%));
+    -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+    transition: --rv 1.3s cubic-bezier(.45, .05, .35, 1);
+  }
+  .js:not(.no-anim) .bm--hero.is-writing:not(.is-signed) .bm-word { --rv: 1; }
+  .js:not(.no-anim) .bm--hero:not(.is-lit) .bm-win .s { transform: translateY(16px); }
+  .js:not(.no-anim) .bm--hero .bm-win .s { transition: fill .4s, transform 1.8s cubic-bezier(.2, .7, .2, 1); }
+}

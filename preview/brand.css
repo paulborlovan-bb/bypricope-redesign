@@ -1,0 +1,17 @@
+/* Logo 03 · The Vienna window, shared by Version 1 and Version 2.
+   Two tall panes below, two small panes on top (the four of them), a little roof,
+   and the sun on the sill. Wordmark: Fraunces, italic "by". */
+.bm { display: inline-flex; align-items: center; gap: .34em; line-height: 1; color: inherit; text-decoration: none; }
+.bm-win { display: block; flex: none; width: 1.32em; height: 1.32em; overflow: visible; }
+.bm-win .f { fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.bm-win .f2 { stroke-width: 1.9; }
+.bm-win .s { fill: var(--bm-sun, #D9773F); transition: fill .4s, transform 1.6s cubic-bezier(.2, .7, .2, 1); }
+.bm-win .g { fill: var(--bm-glow, #F3D68F); opacity: var(--bm-lit, 0); transition: opacity .6s; }
+.bm-text { display: flex; flex-direction: column; align-items: flex-start; }
+.bm-word { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-optical-sizing: auto; font-variation-settings: "SOFT" 60; letter-spacing: -.012em; white-space: nowrap; }
+.bm-word i { font-style: italic; font-variation-settings: "SOFT" 100; color: var(--bm-by, #B8593A); padding-right: .02em; }
+.bm-sub { display: block; margin-top: .7em; font: 600 max(.2em, 9.5px)/1 "Figtree", system-ui, sans-serif; letter-spacing: .26em; text-transform: uppercase; opacity: .78; white-space: nowrap; }
+.bm--stack { flex-direction: column; gap: .34em; text-align: center; }
+.bm--stack .bm-text { align-items: center; }
+.bm--stack .bm-sub { padding-left: .26em; }
+@media (prefers-reduced-motion: reduce) { .bm-win .s, .bm-win .g { transition: none; } }

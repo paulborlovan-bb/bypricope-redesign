@@ -410,7 +410,7 @@
 
   /* the signature writes itself once, then the sun rises at the end of the swash */
   function signHero(then) {
-    var sig = $(".sig--hero");
+    var sig = $(".bm--hero");
     var started = false;
     var go = function () {
       if (started) return;
@@ -425,7 +425,7 @@
     };
     setTimeout(go, 1200);
     if (document.fonts && document.fonts.load) {
-      document.fonts.load('400 64px "Corinthia"').then(function () { requestAnimationFrame(go); }, go);
+      document.fonts.load('400 64px "Fraunces"').then(function () { requestAnimationFrame(go); }, go);
     } else go();
   }
 
